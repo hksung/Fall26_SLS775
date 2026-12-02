@@ -3,7 +3,10 @@ type: lecture
 schedule_order: 13
 date: 2026-12-2
 title: Reproducibility 
-      
+links: 
+    - url: /Slides/120226_Lecture14.pdf
+      name: slides
+            
 ---
 **Lecture notes**
 - Chapter 14 <a href="../Files/notes.pdf#page=101" target="_blank" rel="noopener noreferrer">Reproducibility</a>
